@@ -16,16 +16,20 @@
             }
 
             #container {
-                width: 1000px;
+                width: auto;
                 height: 550px;
-                background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(bgImg.jpg);
-                margin: 20px auto;
 
+                background-image: linear-gradient(rgba(2, 32, 57, 0.87), rgba(0, 0, 0, 0.3)),
+                    url("milkyway.jpg");
+                
+
+                background-size: cover;
+                background-position: center;
+
+                margin: 20px auto;
                 display: flex;
                 justify-content: center;
-                /* centers left-right */
                 align-items: center;
-                /* centers top-bottom */
             }
 
             #calculator {
@@ -46,33 +50,65 @@
             #keyboard {
                 height: 400px;
             }
-            .operator, .number, .empty {
-    width: 50px;
-    height: 50px;
-    margin: 15px;
-    float: left;
-    border-radius: 50%;
-    border-width: 0;
-    font-weight: bold;
-    font-size: 15px;
-}
 
-.number, .empty {
-    background-color: #eaedef;
-}
+            .operator,
+            .number,
+            .empty {
+                width: 50px;
+                height: 50px;
+                margin: 15px;
+                float: left;
+                border-radius: 50%;
+                border-width: 0;
+                font-weight: bold;
+                font-size: 15px;
+            }
 
-.number, .operator {
-    cursor: pointer;
-}
+            .number,
+            .empty {
+                background-color: #eaedef;
+            }
 
-.operator.active, .number.active {
-    font-size: 13px;
-}
+            .number,
+            .operator {
+                cursor: pointer;
+            }
 
-.operator:focus, .number:focus, .empty:focus {
-    outline: 0;
-}
+            .operator.active,
+            .number.active {
+                font-size: 13px;
+            }
 
+            .operator:focus,
+            .number:focus,
+            .empty:focus {
+                outline: 0;
+            }
+
+            button:nth-child(4) {
+                font-size: 20px;
+                background-color: #2e30b2;
+            }
+
+            button:nth-child(8) {
+                font-size: 20px;
+                background-color: #ffa500;
+            }
+
+            button:nth-child(12) {
+                font-size: 20px;
+                background-color: #f08080;
+            }
+
+            button:nth-child(16) {
+                font-size: 20px;
+                background-color: #7d93e0;
+            }
+
+            button:nth-child(20) {
+                font-size: 20px;
+                background-color: #9477af;
+            }
         </style>
 
     </head>
